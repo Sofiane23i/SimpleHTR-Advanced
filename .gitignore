@@ -1,0 +1,34 @@
+# Data files (IAM dataset - requires license)
+data/img/
+data/lines/
+data/words.txt
+data/*.lmdb/
+data/lmdb/
+
+# Python
+src/__pycache__/
+src2/__pycache__/
+*.so
+*.pyc
+__pycache__/
+*.pyo
+
+# IDE
+.idea/
+.vscode/
+*.swp
+
+# Model weights (too large for git)
+*.data-00000-of-00001
+*.index
+*.meta
+snapshot-*
+
+# Other
+dump/
+notes/
+simpleHTR23/
+simpleHTR2/
+*.egg-info/
+dist/
+build/
