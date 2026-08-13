@@ -21,9 +21,9 @@ The original architecture consists of:
 The Transformer architecture replaces the BLSTM with:
 - 5 CNN layers for feature extraction (same as BLSTM)
 - 5 Transformer encoder layers with:
-  - Model dimension: 256
+  - Model dimension: 512
   - 8 attention heads
-  - Feed-forward dimension: 512
+  - Feed-forward dimension: 1024
   - Sinusoidal positional encodings
 - CTC loss and decoding layer
 
